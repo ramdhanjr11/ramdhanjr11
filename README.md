@@ -1,75 +1,49 @@
-<h1 align="center">Hi 👋, I'm Ramdhan</h1>
-<h3 align="center">Mobile Developer | Flutter • Kotlin • Swift</h3>
+# Hi, I'm Ramdhan 👋
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com/?lines=Mobile+Developer;Flutter+%7C+Android+%7C+iOS;Clean+Architecture+Enthusiast;SOLID+Principle+Advocate&center=true&width=500&height=45">
-</p>
+**Software Engineer building AI-powered products, from backend to web and mobile.**
 
----
+I build software where AI does useful work inside the product: assistants that
+answer from real data, and tools that AI agents can call safely. I come from
+mobile development, so I care about how it all feels in the user's hands.
 
-### 👨‍💻 About Me
+📍 Sukabumi, Indonesia · 💼 Asia Quest Indonesia
 
-- 🎓 Bachelor of Computer Science — University of Muhammadiyah Sukabumi  
-- 📱 Mobile Developer with **3+ years experience**  
-- 🧠 Passionate about **Clean Architecture, SOLID Principles, and scalable apps**  
-- 🚀 Experienced with **Flutter, Kotlin, and Swift**  
-- 🔥 Currently exploring **CI/CD for Flutter & mobile automation**  
+> 🔒 **Most of my work lives in private company and client repositories**, so what
+> you see here is only a small part of it: mainly personal projects and learning.
+> I'm happy to talk about my experience and how I approach engineering problems.
 
-💬 Ask me about:
+## What I do
 
-- Flutter Architecture
-- Android Native (Kotlin)
-- Mobile App Performance
-- App Store & Play Store Deployment
+- **AI integration:** LLM features with the Claude API, and tools for AI agents with MCP
+- **Full-stack engineering:** TypeScript, NestJS, React, Vue, PostgreSQL
+- **Business apps:** kintone customization and integration
+- **Mobile:** 3+ years with Flutter, Kotlin and Swift
+- **AI-assisted development:** I build with coding agents, backed by tests, typed contracts and pull requests
 
-⚡ **Fun fact:** Fail fast, succeed faster.
+## Freelance work
 
----
+### Tanya Ners: parenting education app
 
-# 🛠 Tech Stack
+A mobile app where Indonesian parents learn breastfeeding, starting solids and
+newborn care through practical videos and guides from experienced nurses.
+Live on both stores, with **5,000+ downloads on Google Play**.
 
-<p align="center">
+[Google Play](https://play.google.com/store/apps/details?id=net.tanyaners.app) · [App Store](https://apps.apple.com/id/app/tanya-ners-belajar-parenting/id6755751402)
 
-<img src="https://skillicons.dev/icons?i=flutter,kotlin,swift,androidstudio,git,firebase,dart,java,typescript,vue,html,css"/>
+## Selected public projects
 
-</p>
+- **[FR-APP](https://github.com/ramdhanjr11/FR-APP):** face recognition in Flutter, using TensorFlow Lite and Google ML Kit
+- **[Sea-Kidul-App](https://github.com/ramdhanjr11/Sea-Kidul-App):** my thesis project, an Android app built around Dijkstra's shortest-path algorithm
+- **[Holy-Quran-App](https://github.com/ramdhanjr11/Holy-Quran-App):** a Quran reading app built with Flutter
 
----
+## Tech stack
 
-# 🌐 Connect With Me
+- **AI:** Claude API · Model Context Protocol · TensorFlow Lite · ML Kit
+- **Backend:** NestJS · Fastify · PostgreSQL · Drizzle
+- **Web:** TypeScript · React · Next.js · Vue · kintone
+- **Mobile:** Flutter · Kotlin · Swift
+- **Tooling:** Docker · Playwright · Git
 
-<p align="center">
+## Let's connect
 
-<a href="https://linkedin.com/in/ramdhanjr11">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://instagram.com/ramdhan.official">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="mailto:ramdhanjr690@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=ramdhanjr11&theme=tokyonight"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ramdhanjr11&theme=tokyo-night&area=true&hide_border=true"/>
-
-</p>
+[LinkedIn](https://linkedin.com/in/ramdhanjr11) · [Email](mailto:ramdhanjr690@gmail.com)

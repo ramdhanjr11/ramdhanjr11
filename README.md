@@ -16,7 +16,7 @@ development, so I care about how it all feels in the user's hands.
 
 - **Client collaboration:** aligning expectations, scope and project goals, from requirements to delivery
 - **Full-stack engineering:** TypeScript, NestJS, React, Vue, PostgreSQL
-- **Business apps:** kintone customization and integration
+- **ERP and business systems:** client solutions on kintone with custom UI, including inventory management and stock-taking
 - **Mobile:** 3+ years with Flutter, Kotlin and Swift, including reusable libraries and development standards
 - **AI-assisted development:** I build with coding agents, backed by tests, typed contracts and pull requests
 

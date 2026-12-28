@@ -16,6 +16,7 @@ development, so I care about how it all feels in the user's hands.
 
 - **Client collaboration:** aligning expectations, scope and project goals, from requirements to delivery
 - **Full-stack engineering:** TypeScript, NestJS, React, Vue, PostgreSQL
+- **Business apps:** kintone customization and integration
 - **Mobile:** 3+ years with Flutter, Kotlin and Swift, including reusable libraries and development standards
 - **AI-assisted development:** I build with coding agents, backed by tests, typed contracts and pull requests
 
@@ -41,7 +42,7 @@ the project's coding standards and conventions.
 ## Tech stack
 
 - **Backend:** NestJS · Fastify · PostgreSQL · Drizzle
-- **Web:** TypeScript · React · Next.js · Vue
+- **Web:** TypeScript · React · Next.js · Vue · kintone
 - **Mobile:** Flutter · Kotlin · Swift
 - **On-device ML:** TensorFlow Lite · ML Kit
 - **Tooling:** Docker · Playwright · Git

@@ -1,12 +1,12 @@
 # Hi, I'm Ramdhan 👋
 
-**Software Engineer building AI-powered products, from backend to web and mobile.**
+**Software Engineer · Full-Stack & Mobile · Turning client goals into working software with AI-assisted development.**
 
-I build software where AI does useful work inside the product: assistants that
-answer from real data, and tools that AI agents can call safely. I come from
-mobile development, so I care about how it all feels in the user's hands.
+I work directly with clients to understand what they need, align on scope and
+priorities, and deliver what the project set out to achieve. I come from mobile
+development, so I care about how it all feels in the user's hands.
 
-📍 Sukabumi, Indonesia · 💼 Asia Quest Indonesia
+📍 Sukabumi, Indonesia · 💼 AsiaQuest Indonesia
 
 > 🔒 **Most of my work lives in private company and client repositories**, so what
 > you see here is only a small part of it: mainly personal projects and learning.
@@ -14,10 +14,9 @@ mobile development, so I care about how it all feels in the user's hands.
 
 ## What I do
 
-- **AI integration:** LLM features with the Claude API, and tools for AI agents with MCP
+- **Client collaboration:** aligning expectations, scope and project goals, from requirements to delivery
 - **Full-stack engineering:** TypeScript, NestJS, React, Vue, PostgreSQL
-- **Business apps:** kintone customization and integration
-- **Mobile:** 3+ years with Flutter, Kotlin and Swift
+- **Mobile:** 3+ years with Flutter, Kotlin and Swift, including reusable libraries and development standards
 - **AI-assisted development:** I build with coding agents, backed by tests, typed contracts and pull requests
 
 ## Freelance work
@@ -27,6 +26,9 @@ mobile development, so I care about how it all feels in the user's hands.
 A mobile app where Indonesian parents learn breastfeeding, starting solids and
 newborn care through practical videos and guides from experienced nurses.
 Live on both stores, with **5,000+ downloads on Google Play**.
+
+As a freelance developer, I refactored the entire core product and established
+the project's coding standards and conventions.
 
 [Google Play](https://play.google.com/store/apps/details?id=net.tanyaners.app) · [App Store](https://apps.apple.com/id/app/tanya-ners-belajar-parenting/id6755751402)
 
@@ -38,10 +40,10 @@ Live on both stores, with **5,000+ downloads on Google Play**.
 
 ## Tech stack
 
-- **AI:** Claude API · Model Context Protocol · TensorFlow Lite · ML Kit
 - **Backend:** NestJS · Fastify · PostgreSQL · Drizzle
-- **Web:** TypeScript · React · Next.js · Vue · kintone
+- **Web:** TypeScript · React · Next.js · Vue
 - **Mobile:** Flutter · Kotlin · Swift
+- **On-device ML:** TensorFlow Lite · ML Kit
 - **Tooling:** Docker · Playwright · Git
 
 ## Let's connect
